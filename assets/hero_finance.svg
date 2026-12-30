@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="520" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172033"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentBluePurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Glass Card -->
+  <rect x="12" y="12" width="496" height="316" rx="24" fill="url(#bgCard)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle Glow Orbs -->
+  <circle cx="110" cy="80" r="70" fill="#3B82F6" fill-opacity="0.10"/>
+  <circle cx="410" cy="250" r="85" fill="#8B5CF6" fill-opacity="0.12"/>
+
+  <!-- Top Mini Header -->
+  <circle cx="44" cy="44" r="6" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="64" cy="44" r="6" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="84" cy="44" r="6" fill="#22C55E" fill-opacity="0.8"/>
+  <rect x="330" y="34" width="144" height="20" rx="10" fill="#1E293B" stroke="#334155"/>
+  <circle cx="346" cy="44" r="4" fill="#22C55E"/>
+  <rect x="358" y="40" width="96" height="8" rx="4" fill="#475569"/>
+
+  <!-- Left Wallet / Balance Card -->
+  <rect x="36" y="76" width="210" height="112" rx="16" fill="url(#accentBluePurple)"/>
+  <rect x="54" y="96" width="44" height="10" rx="5" fill="#E0E7FF" fill-opacity="0.5"/>
+  <rect x="54" y="116" width="110" height="18" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="54" y="148" width="76" height="8" rx="4" fill="#E0E7FF" fill-opacity="0.65"/>
+  <circle cx="212" cy="108" r="14" fill="#22D3EE" fill-opacity="0.35"/>
+  <circle cx="202" cy="108" r="14" fill="#FFFFFF" fill-opacity="0.25"/>
+
+  <!-- Right Budget Progress Card -->
+  <rect x="266" y="76" width="218" height="112" rx="16" fill="#1E293B" stroke="#334155"/>
+  <rect x="284" y="96" width="92" height="10" rx="5" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="284" y="116" width="64" height="16" rx="5" fill="#22C55E" fill-opacity="0.85"/>
+  <rect x="284" y="146" width="182" height="12" rx="6" fill="#0F172A"/>
+  <rect x="284" y="146" width="128" height="12" rx="6" fill="url(#accentCyan)"/>
+  <rect x="284" y="168" width="110" height="7" rx="3.5" fill="#64748B" fill-opacity="0.6"/>
+
+  <!-- Bottom Analytics Line Chart Card -->
+  <rect x="36" y="206" width="448" height="98" rx="16" fill="#1E293B" stroke="#334155"/>
+  <path d="M56 284 L120 264 L184 272 L248 240 L312 250 L376 226 L440 232 L464 218 L464 292 L56 292 Z" fill="url(#areaFill)"/>
+  <path d="M56 284 L120 264 L184 272 L248 240 L312 250 L376 226 L440 232 L464 218" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="248" cy="240" r="5" fill="#8B5CF6" stroke="#F8FAFC" stroke-width="2"/>
+  <circle cx="376" cy="226" r="5" fill="#22D3EE" stroke="#F8FAFC" stroke-width="2"/>
+  <circle cx="464" cy="218" r="5" fill="#22C55E" stroke="#F8FAFC" stroke-width="2"/>
+</svg>

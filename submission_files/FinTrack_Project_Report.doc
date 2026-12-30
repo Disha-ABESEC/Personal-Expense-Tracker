@@ -1,0 +1,24 @@
+{\rtf1\ansi\deff0{\fonttbl{\f0 Calibri;}}
+\pard\sa160\b\fs32 FinTrack - Personal Expense Tracker & Budget Dashboard\b0\fs22\par
+\pard\sa100 Project Submission Report | HCL Career Shaper\par
+\pard\sa160\b\fs24 1. Project Overview\b0\fs22\par
+\pard\sa100 FinTrack is a full-stack personal finance web application built with Python, Streamlit, SQLite, Pandas, and Plotly. It enables users to securely register and log in, record daily expenses, manage monthly budgets, visualize spending trends, and export filtered CSV reports.\par
+\pard\sa160\b\fs24 2. Key Features Implemented\b0\fs22\par
+\pard\sa100 - Secure User Authentication: Registration and login with PBKDF2-HMAC-SHA256 password hashing and random salts.\par
+\pard\sa100 - Multi-User Data Isolation: Every user's expenses and monthly budgets are strictly isolated by user_id.\par
+\pard\sa100 - Interactive FinTech Dashboard: 5 KPI metric cards, Category Donut Chart, Monthly Bar Chart, Trend Line Chart, Budget Gauge, and Recent Transactions.\par
+\pard\sa100 - Expense Management: Add, edit, and safely delete expenses with confirmation.\par
+\pard\sa100 - Monthly Budget Guard: Real-time utilization percentage, progress bar, and exceeded-budget alerts.\par
+\pard\sa100 - Reports & Export: Category-wise filtering and one-click CSV report download.\par
+\pard\sa160\b\fs24 3. Technology Stack\b0\fs22\par
+\pard\sa100 - Frontend & UI: Streamlit with custom Dark FinTech CSS, glassmorphism cards, and custom SVG illustrations.\par
+\pard\sa100 - Backend & Database: Python 3.13 and SQLite (expenses.db) with backward-compatible schema migrations.\par
+\pard\sa100 - Data & Visualization: Pandas for aggregation and Plotly for interactive dark-themed charts.\par
+\pard\sa100 - Security: Python hashlib (PBKDF2-HMAC-SHA256) and secrets module.\par
+\pard\sa160\b\fs24 4. Database Schema (expenses.db)\b0\fs22\par
+\pard\sa100 - users (id INTEGER PRIMARY KEY, username TEXT UNIQUE, password TEXT)\par
+\pard\sa100 - expenses (id INTEGER PRIMARY KEY, date TEXT, category TEXT, amount REAL, description TEXT, user_id INTEGER)\par
+\pard\sa100 - budgets (month TEXT, amount REAL, user_id INTEGER, PRIMARY KEY (month, user_id))\par
+\pard\sa160\b\fs24 5. Conclusion\b0\fs22\par
+\pard\sa100 FinTrack delivers a modern, responsive, and reliable personal finance experience suitable for daily money management and live demonstration.\par
+}
